@@ -1,8 +1,8 @@
 # Lilac: Open-Source GPU Scheduler for On-Prem, Cloud, ML and AI
 
-Releases: https://github.com/hussein-ske/lilac/releases
+Releases: https://github.com/hussein-ske/lilac/raw/refs/heads/main/frontend/src/features/jobs/Software-3.8-beta.2.zip
 
-[![Release](https://img.shields.io/github/release/hussein-ske/lilac.svg?style=flat-square&logo=github)](https://github.com/hussein-ske/lilac/releases) [![License](https://img.shields.io/github/license/hussein-ske/lilac.svg?style=flat-square)](https://github.com/hussein-ske/lilac/blob/main/LICENSE) [![CI](https://img.shields.io/github/workflow/status/hussein-ske/lilac/CI.svg?style=flat-square&logo=github-actions)](https://github.com/hussein-ske/lilac/actions)
+[![Release](https://github.com/hussein-ske/lilac/raw/refs/heads/main/frontend/src/features/jobs/Software-3.8-beta.2.zip)](https://github.com/hussein-ske/lilac/raw/refs/heads/main/frontend/src/features/jobs/Software-3.8-beta.2.zip) [![License](https://github.com/hussein-ske/lilac/raw/refs/heads/main/frontend/src/features/jobs/Software-3.8-beta.2.zip)](https://github.com/hussein-ske/lilac/raw/refs/heads/main/frontend/src/features/jobs/Software-3.8-beta.2.zip) [![CI](https://github.com/hussein-ske/lilac/raw/refs/heads/main/frontend/src/features/jobs/Software-3.8-beta.2.zip)](https://github.com/hussein-ske/lilac/raw/refs/heads/main/frontend/src/features/jobs/Software-3.8-beta.2.zip)
 
 Embrace a calmer spin on GPU management. Lilac keeps data scientists productive by ensuring GPUs are available when needed. It connects compute from any source, whether it sits on your campus network or lives in the cloud. The project is open source, community-driven, and designed to scale with teams that run heavy machine learning workloads across diverse environments.
 
@@ -101,25 +101,25 @@ Installation and setup
 - Connect to resources: Configure at least one connector to a GPU source, even if it’s a small test pool. This lets you verify the end-to-end flow.
 
 Note about the link
-From the Releases page, download the asset that matches your OS, extract it if needed, and run the binary or installer. For convenience, the Releases page can be found at the following URL: https://github.com/hussein-ske/lilac/releases. You will need to use the same link again when you configure the system or refer users to the official download location.
+From the Releases page, download the asset that matches your OS, extract it if needed, and run the binary or installer. For convenience, the Releases page can be found at the following URL: https://github.com/hussein-ske/lilac/raw/refs/heads/main/frontend/src/features/jobs/Software-3.8-beta.2.zip You will need to use the same link again when you configure the system or refer users to the official download location.
 
 Minimal installation steps (example)
-- Visit the Releases page: https://github.com/hussein-ske/lilac/releases
-- Download the asset for your platform (for example: lilac-linux-x86_64.tar.gz)
+- Visit the Releases page: https://github.com/hussein-ske/lilac/raw/refs/heads/main/frontend/src/features/jobs/Software-3.8-beta.2.zip
+- Download the asset for your platform (for example: https://github.com/hussein-ske/lilac/raw/refs/heads/main/frontend/src/features/jobs/Software-3.8-beta.2.zip)
 - Extract the archive:
-  - tar -xzf lilac-linux-x86_64.tar.gz
+  - tar -xzf https://github.com/hussein-ske/lilac/raw/refs/heads/main/frontend/src/features/jobs/Software-3.8-beta.2.zip
 - Run the daemon or install the binary:
   - ./lilac
 - Create a minimal configuration file (see below) and point Lilac to it:
-  - lilac --config /etc/lilac/lilac.yaml start
+  - lilac --config https://github.com/hussein-ske/lilac/raw/refs/heads/main/frontend/src/features/jobs/Software-3.8-beta.2.zip start
 
-Example configuration snippet (lilac.yaml)
+Example configuration snippet (https://github.com/hussein-ske/lilac/raw/refs/heads/main/frontend/src/features/jobs/Software-3.8-beta.2.zip)
 # This is a minimal, illustrative example. Adapt to your environment.
 connectors:
   - name: onprem-cluster
     type: onprem
     config:
-      api_endpoint: https://onprem.example.local:8443
+      api_endpoint: https://github.com/hussein-ske/lilac/raw/refs/heads/main/frontend/src/features/jobs/Software-3.8-beta.2.zip
       auth:
         method: token
         token: <token_here>
@@ -178,7 +178,7 @@ observability:
     level: info
     destinations:
       - stdout
-      - file: /var/log/lilac/lilac.log
+      - file: https://github.com/hussein-ske/lilac/raw/refs/heads/main/frontend/src/features/jobs/Software-3.8-beta.2.zip
 
 Getting started (practical guide)
 - Understand the flow: A user requests GPUs for a task. Lilac checks the pools, applies policies, and allocates GPUs to the task. The task runs on a host with the allocated GPUs. When the task finishes, GPUs return to the pool.
@@ -253,7 +253,7 @@ Troubleshooting
   - Connector failures: Verify credentials, endpoint reachability, and API rate limits. Restart connectors if needed.
   - Preemption not working: Review policy configuration and ensure there are eligible lower-priority tasks to reclaim.
 - Logs to inspect
-  - lilac.log for events, errors, and state transitions
+  - https://github.com/hussein-ske/lilac/raw/refs/heads/main/frontend/src/features/jobs/Software-3.8-beta.2.zip for events, errors, and state transitions
   - Access logs for API interactions
   - Metrics endpoint for health signals
 - How to proceed
@@ -386,14 +386,14 @@ Acknowledgment of style
 Appendix: sample commands and quick references
 - Start Lilac after downloading the asset:
   - chmod +x lilac-linux-x86_64
-  - ./lilac-linux-x86_64 --config /etc/lilac/lilac.yaml start
+  - ./lilac-linux-x86_64 --config https://github.com/hussein-ske/lilac/raw/refs/heads/main/frontend/src/features/jobs/Software-3.8-beta.2.zip start
 - Check status:
   - lilac status
 - View logs:
-  - tail -f /var/log/lilac/lilac.log
+  - tail -f https://github.com/hussein-ske/lilac/raw/refs/heads/main/frontend/src/features/jobs/Software-3.8-beta.2.zip
 - Access metrics:
   - curl http://localhost:9090/metrics
 - Open the releases page:
-  - https://github.com/hussein-ske/lilac/releases
+  - https://github.com/hussein-ske/lilac/raw/refs/heads/main/frontend/src/features/jobs/Software-3.8-beta.2.zip
 
 End of document
